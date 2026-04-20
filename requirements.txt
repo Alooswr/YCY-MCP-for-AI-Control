@@ -1,0 +1,9 @@
+# MCP SDK（含 CLI 工具，用于 mcp dev 调试）
+mcp[cli]
+
+# BLE 通信
+bleak>=0.21.0
+
+# 役次元设备库（本地安装）
+# 安装方式：pip install -e ../PyDGLab-WS-for-YCY
+pydglab-ws
