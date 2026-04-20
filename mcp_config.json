@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ycy-device-controller": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["server.py"]
+    }
+  }
+}

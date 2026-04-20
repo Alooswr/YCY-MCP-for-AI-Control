@@ -7,3 +7,7 @@ bleak>=0.21.0
 # 役次元设备库（本地安装）
 # 安装方式：pip install -e ../PyDGLab-WS-for-YCY
 pydglab-ws
+
+# 小智 WebSocket 接入层依赖
+websockets>=12.0
+python-dotenv>=1.0.0
